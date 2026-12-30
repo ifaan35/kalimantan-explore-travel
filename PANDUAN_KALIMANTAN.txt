@@ -1,0 +1,81 @@
+PANDUAN WEBSITE KALIMANTAN EXPLORE TRAVEL
+=========================================
+
+1. TENTANG PROYEK
+
+Website ini dibuat dengan HTML, CSS, dan JavaScript statis. Tidak memerlukan
+PHP, database, CDN, font online, maupun koneksi internet untuk menjalankan
+halaman. Ilustrasi dan ikon tersimpan di dalam proyek.
+
+Struktur utama:
+kalimantan_travel/
+|-- index.html
+|-- management.html
+|-- layanan.html
+|-- hubungi.html
+|-- assets/
+|   |-- style.css
+|   `-- script.js
+`-- PANDUAN_KALIMANTAN.txt
+
+Folder kalimantan_travel/kalimantan_travel berisi halaman pengalihan statis
+dari salinan lama ke halaman di folder utama. Situs utama ada di folder
+terluar.
+
+2. CARA MEMBUKA WEBSITE
+
+- Buka index.html dengan browser, atau
+- Jalankan folder proyek dengan server statis apa pun (misalnya ekstensi
+  Live Server di VS Code).
+
+Tidak perlu menyalakan Apache atau MySQL di XAMPP. Navigasi antarhalaman
+menggunakan berkas .html dan aset lokal.
+
+3. HALAMAN WEBSITE
+
+index.html
+    Informasi bisnis, visi, misi, dan destinasi unggulan.
+
+management.html
+    Bagan direktur dan manajer.
+
+layanan.html
+    Daftar layanan perjalanan wisata.
+
+hubungi.html
+    Alamat email dan nomor HP organisasi.
+
+assets/style.css
+    Warna, tata letak, kartu, dan tampilan responsif.
+
+assets/script.js
+    Interaksi sisi browser.
+
+4. CARA MENGUBAH KONTEN DAN TAMPILAN
+
+Buka berkas HTML terkait dengan editor teks:
+- Informasi bisnis dan destinasi: index.html
+- Nama dan jabatan tim: management.html
+- Daftar layanan: layanan.html
+- Informasi kontak: hubungi.html
+
+Header navigasi dan footer ditulis di setiap halaman. Jika mengubah nama
+organisasi atau slogan, sesuaikan nilainya di semua halaman HTML.
+
+Untuk mengubah warna, edit variabel --green, --cream, atau --gold di bagian
+:root pada assets/style.css. Simpan perubahan lalu muat ulang browser.
+
+5. PUBLIKASI
+
+Unggah isi folder utama ke hosting statis yang menyediakan HTTPS, misalnya
+GitHub Pages, Netlify, atau Cloudflare Pages. Pastikan index.html berada di
+folder publik utama hosting (document root). Tidak perlu mengunggah folder
+XAMPP atau memasang runtime PHP.
+
+6. PEMERIKSAAN SEDERHANA
+
+- Pastikan index.html, management.html, layanan.html, dan hubungi.html dapat
+  dibuka.
+- Klik seluruh tautan navigasi dan pastikan halaman yang benar terbuka.
+- Uji tampilan layar kecil dengan mempersempit jendela browser.
+- Pastikan folder assets ikut disalin agar CSS dan JavaScript tersedia.
